@@ -1,0 +1,60 @@
+# Build outputs & compiled binaries (NEVER commit binaries)
+build/
+dist/
+out/
+*.so
+*.o
+*.a
+*.elf
+*.bin
+*.exe
+*.dll
+*.dylib
+
+# Firmware dumps, extracted filesystems, backups (STRICTLY PROHIBITED)
+extracted*/
+firmware*/
+fw_*/
+sysroot/
+backup*/
+nflash*/
+*.tar
+*.tar.gz
+*.tgz
+*.zip
+*.7z
+*.img
+*.dat
+
+# Third-party media assets (audio, LUTs, images)
+*.wav
+*.mp3
+*.flac
+*.ogg
+*.cube
+*.3dl
+*.jpg
+*.jpeg
+*.png
+*.arw
+*.dng
+
+# Logs, session captures, and temporary files
+*.log
+*.tmp
+live-session*/
+logs/
+.deps/
+pmca-src/
+zig-toolchain/
+
+# Python & IDE
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
